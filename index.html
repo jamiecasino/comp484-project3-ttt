@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Timed Typing Test App | Typing Test</title>
+
+    <script src="script.js" defer></script>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,400i,700,700i,900,900i" type="text/css" media="all">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Website header -->
+    <header class="masthead">
+        <h1>Timed Typing Test App</h1>
+        <p>Improve your Typing skills!</p>
+    </header>
+
+    <main class="main">
+
+        <!-- Typing test instructions -->
+        <article class="intro">
+            <p>This is a typing test. Your goal is to duplicate the provided text exactly. The timer starts when you begin typing and stops when you successfully match the entire paragraph. Good luck! :)</p>
+        </article>
+
+        <section class="test-area">
+
+            <!-- Randomly selected paragraph -->
+            <h2>Type the Following Text:</h2>
+
+            <div id="origin-text">
+                <p>The text to test.</p>
+            </div>
+
+            <!-- User typing area -->
+            <div class="test-wrapper">
+                <textarea id="test-area"
+                    name="textarea"
+                    rows="6"
+                    placeholder="Start typing here..."
+                    aria-label="Typing test input"
+                    spellcheck="false"
+                    autocomplete="off"
+                    autocorrect="off"
+                    autocapitalize="off"></textarea>
+            </div>
+
+            <!-- Visual feedback guide -->
+            <div class="color-guide">
+                <span>🔵 Correct</span>
+                <span>🔴 Typo</span>
+                <span>🟢 Completed</span>
+            </div>
+
+            <!-- Live performance metrics -->
+            <div class="meta">
+
+                <section id="clock" class="metric">
+                    <h3>Time</h3>
+                    <div class="timer">00:00:00</div>
+                </section>
+
+                <section class="metric">
+                    <h3>WPM</h3>
+                    <div id="wpm">0</div>
+                </section>
+
+                <section class="metric">
+                    <h3>Errors</h3>
+                    <div id="errors">0</div>
+                </section>
+
+            </div>
+
+            <!-- Reset button -->
+            <button id="reset">Start Over</button>
+
+            <!-- Saved leaderboard -->
+            <section class="leaderboard">
+                <h2>🏆 Top Three Fastest Scores</h2>
+
+                <p>Your best completion times are automatically saved.</p>
+
+                <ol id="score-list">
+                    <li>No score yet</li>
+                    <li>No score yet</li>
+                    <li>No score yet</li>
+                </ol>
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- Website footer -->
+    <footer>
+        <p>Created by Jamie Casino | COMP 484</p>
+        <p>Project 3 - Timed Typing Test App</p>
+    </footer>
+
+</body>
+
+</html>

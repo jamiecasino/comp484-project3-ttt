@@ -1,0 +1,326 @@
+/*--------------------------------------------------------------
+Typography and General Styling
+--------------------------------------------------------------*/
+
+* {
+    box-sizing: border-box;
+}
+
+body,
+button,
+input,
+select,
+textarea {
+    font-family: 'Source Sans Pro', Helvetica, Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #fff5f8;
+    color: #503343;
+}
+
+h1,
+h2,
+h3 {
+    margin: 0;
+}
+
+/*--------------------------------------------------------------
+Website Header
+--------------------------------------------------------------*/
+
+.masthead {
+    padding: 35px 20px;
+    background-color: #ed91bd;
+    color: #702448;
+    text-align: center;
+}
+
+.masthead h1 {
+    font-size: 42px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.masthead p {
+    margin: 5px 0 0;
+    font-size: 18px;
+}
+
+/*--------------------------------------------------------------
+Introduction
+--------------------------------------------------------------*/
+
+.intro {
+    padding: 25px;
+    background-color: #fce3ef;
+    color: #704359;
+    text-align: center;
+}
+
+.intro p {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/*--------------------------------------------------------------
+Typing Test Container
+--------------------------------------------------------------*/
+
+.test-area {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(160, 70, 110, 0.10);
+}
+
+.test-area h2 {
+    font-size: 23px;
+    color: #ad4777;
+    margin-bottom: 15px;
+}
+
+/* Random paragraph displayed to the user */
+
+#origin-text {
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #fce7f0;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+#origin-text p {
+    margin: 0;
+}
+
+/*--------------------------------------------------------------
+Typing Input and Visual Feedback
+--------------------------------------------------------------*/
+
+/* Grey is the default border color.
+   JavaScript changes it to blue, red, or green. */
+
+.test-wrapper {
+    display: flex;
+    border: 4px solid #9ca3af;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: border-color 0.2s ease;
+}
+
+.test-wrapper textarea {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    min-height: 140px;
+    padding: 18px;
+    border: none;
+    outline: none;
+    resize: vertical;
+    background-color: #ffffff;
+    color: #503343;
+    line-height: 1.8;
+}
+
+.test-wrapper textarea::placeholder {
+    color: #a58a97;
+}
+
+.test-wrapper textarea:read-only {
+    background-color: #f0fdf4;
+}
+
+/* Visual feedback legend */
+
+.color-guide {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 12px;
+    font-size: 14px;
+    color: #79596a;
+}
+
+/*--------------------------------------------------------------
+Live Performance Metrics
+--------------------------------------------------------------*/
+
+.meta {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.metric {
+    padding: 18px 10px;
+    background-color: #fff0f6;
+    border: 1px solid #f4d3e3;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.metric h3 {
+    color: #ad4777;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.timer,
+#wpm,
+#errors {
+    color: #702448;
+    font-size: 30px;
+    font-weight: bold;
+    font-variant-numeric: tabular-nums;
+}
+
+/*--------------------------------------------------------------
+Start Over Button
+--------------------------------------------------------------*/
+
+#reset {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    background-color: #d967a0;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#reset:hover {
+    background-color: #b94b83;
+}
+
+#reset:active {
+    transform: scale(0.99);
+}
+
+#reset:focus-visible {
+    outline: 3px solid #702448;
+    outline-offset: 3px;
+}
+
+/*--------------------------------------------------------------
+Leaderboard
+--------------------------------------------------------------*/
+
+.leaderboard {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 12px;
+    background-color: #fff5f8;
+    border: 1px solid #f4d3e3;
+}
+
+.leaderboard h2 {
+    color: #ad4777;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.leaderboard p {
+    margin: 0 0 15px;
+    color: #79596a;
+    font-size: 15px;
+}
+
+#score-list {
+    margin: 0;
+    padding-left: 30px;
+}
+
+#score-list li {
+    margin-bottom: 10px;
+    padding: 12px 18px;
+    background-color: white;
+    border-radius: 8px;
+    color: #702448;
+    font-weight: bold;
+    font-variant-numeric: tabular-nums;
+}
+
+#score-list li:last-child {
+    margin-bottom: 0;
+}
+
+#score-list li::marker {
+    color: #ad4777;
+    font-weight: bold;
+}
+
+/*--------------------------------------------------------------
+Footer
+--------------------------------------------------------------*/
+
+footer {
+    padding: 25px 15px;
+    background-color: #ed91bd;
+    color: #702448;
+    text-align: center;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 4px 0;
+}
+
+/*--------------------------------------------------------------
+Responsive Design
+--------------------------------------------------------------*/
+
+@media screen and (max-width: 850px) {
+    .test-area {
+        margin: 25px 20px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .masthead h1 {
+        font-size: 32px;
+    }
+
+    .test-area {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    .meta {
+        gap: 8px;
+    }
+
+    .metric {
+        padding: 12px 5px;
+    }
+
+    .timer,
+    #wpm,
+    #errors {
+        font-size: 22px;
+    }
+
+    .color-guide {
+        gap: 10px;
+        font-size: 12px;
+    }
+
+    .leaderboard {
+        padding: 18px;
+    }
+}
